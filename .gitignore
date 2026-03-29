@@ -1,0 +1,8 @@
+build/
+install/
+log/
+src/my_cpp_pkg/include/my_cpp_pkg/cpp-httplib/
+.vscode/
+*.db
+*.db-shm
+*.db-wal
